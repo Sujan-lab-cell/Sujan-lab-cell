@@ -31,6 +31,40 @@ Currently exploring **ROS2, robotics and automation, reinforcement learning, mul
 
 
 ---
+### 📊 GitHub & Problem Solving Metrics
+
+<a href="https://github.com/Sujan-lab-cell#year-list-container">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="cards/stats-dark.svg">
+    <img src="cards/stats-light.svg" align="left" width="48%" alt="Sujan's GitHub stats">
+  </picture>
+</a>
+<a href="https://github.com/Sujan-lab-cell?tab=repositories">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="cards/languages-dark.svg">
+    <img src="cards/languages-light.svg" align="right" width="48%" alt="Languages by repo count">
+  </picture>
+</a>
+<br clear="all">
+
+<br>
+
+<div align="center">
+  <a href="https://leetcode.com/u/Sujan_lab_cell/" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/Sujan_lab_cell?theme=dark&font=baloo&ext=activity">
+      <img src="https://leetcard.jacoblin.cool/Sujan_lab_cell?theme=light&font=baloo&ext=activity" alt="Sujan's LeetCode Stats" />
+    </picture>
+  </a>
+</div>
+
+<br>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sujan253&bg_color=0d1117&color=a98ff7&line=7ccdf2&point=ffffff&area=true&hide_border=true" alt="Sujan's Activity Graph" width="96%" />
+</div>
+
+---
 
 
 ##  Tech Stack
